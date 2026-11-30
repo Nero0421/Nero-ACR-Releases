@@ -1,6 +1,6 @@
 {
   "author": "Nero",
-  "version": "1.0.8.8",
+  "version": "1.0.8.9",
   "description": "支持高难/日随，有任何意见请联系我",
   "supportedJobs": [
     {
@@ -50,6 +50,10 @@
     {
       "job": "BRD",
       "contentScope": "Unspecified"
+    },
+    {
+      "job": "NIN",
+      "contentScope": "Unspecified"
     }
   ],
   "apiVersion": 15,
@@ -57,5 +61,5 @@
   "downloadUrl": "https://raw.githubusercontent.com/Nero0421/Nero-ACR-Releases/main/prome-community-package/Nero.zip",
   "sourceRepositoryUrl": "https://github.com/Nero0421/Nero-PR-Rotations",
   "sponsorUrl": "https://ifdian.net/a/Nero0421",
-  "sha256": "0fffe375e61ec8c4c0931a9f38d1d13f6338b4e525cf2266503d1611ae5bff98"
+  "sha256": "894b72b6f7ebf028fb3b2179efe05c50d8d6a104b7e7f7827819daca96bf437b"
 }

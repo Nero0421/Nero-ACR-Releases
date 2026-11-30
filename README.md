@@ -30,8 +30,10 @@ https://raw.githubusercontent.com/Nero0421/Nero-ACR-Releases/main/prome-communit
 
 ## 当前版本
 
-- 职业：蝰蛇 Viper、钐镰客 Reaper、武僧 Monk、武士 Samurai、龙骑士 Dragoon、舞者 Dancer、赤魔法师 Red Mage、黑魔法师 Black Mage、绘灵法师 Pictomancer、召唤师 Summoner、机工士 Machinist、吟游诗人 Bard，单 `Nero.dll` 十二职业合包。
-- 版本：1.0.8.8，适配 PromeRotation 1.5.11.1+（apiVersion 15）。
+- 职业：蝰蛇 Viper、钐镰客 Reaper、武僧 Monk、武士 Samurai、龙骑士 Dragoon、舞者 Dancer、赤魔法师 Red Mage、黑魔法师 Black Mage、绘灵法师 Pictomancer、召唤师 Summoner、机工士 Machinist、吟游诗人 Bard、忍者 Ninja，单 `Nero.dll` 十三职业合包。
+- 版本：1.0.8.9，适配 PromeRotation 1.5.11.1+（apiVersion 15）。
+- 1.0.8.9 新增忍者 NIN，支持日随、高难、倒计时起手、QT/热键、时间轴资源规划与战斗录制。长臂猿默认开启、扩程 3 米，可在战斗设置中调整。
+- 蝰蛇起手双牙增加动作确认与重试，减少动作锁导致的漏放。忍者开发版用户可切换至正式「Nero忍者」。
 - 1.0.8.8 修复日间模式下调低主界面、QT 或热键窗口透明度时意外切换夜间配色的问题。王冠、中央字标和背景光效随滑块淡出，毛玻璃强度平滑过渡。
 - 1.0.8.7 十二职业战斗录制支持逐次查看选招理由、目标和动作确认。每场生成复盘报告，可用同一份录制对比两个版本。反馈问题时请发送停止录制后的 .jsonl.gz 原文件，并注明场次和大致时间。
 - 蝰蛇按实际出手时间预测灵力，恢复按连段与增益选蛇刀，站错身位时按已有自动真北设置处理。武士按队伍实际情况对齐团辅，机工可选择人偶跟随实际团辅。
