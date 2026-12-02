@@ -1,7 +1,7 @@
 {
   "author": "Nero",
-  "version": "1.0.8.10",
-  "description": "支持高难/日随，有任何意见请联系我",
+  "version": "1.0.8.11",
+  "description": "\u652F\u6301\u9AD8\u96BE/\u65E5\u968F\uFF0C\u6709\u4EFB\u4F55\u610F\u89C1\u8BF7\u8054\u7CFB\u6211",
   "supportedJobs": [
     {
       "job": "VPR",
@@ -61,5 +61,5 @@
   "downloadUrl": "https://raw.githubusercontent.com/Nero0421/Nero-ACR-Releases/main/prome-community-package/Nero.zip",
   "sourceRepositoryUrl": "https://github.com/Nero0421/Nero-PR-Rotations",
   "sponsorUrl": "https://ifdian.net/a/Nero0421",
-  "sha256": "16eb5caa14e396f50303fb8e6e7bb91e68e0553316a54aab2fcfda9ca51fee5b"
+  "sha256": "81625396e4bc1ac58aa0d6e1be44df511845b34a8b5808aa19bd53540b4b4212"
 }

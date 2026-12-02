@@ -31,7 +31,11 @@ https://raw.githubusercontent.com/Nero0421/Nero-ACR-Releases/main/prome-communit
 ## 当前版本
 
 - 职业：蝰蛇 Viper、钐镰客 Reaper、武僧 Monk、武士 Samurai、龙骑士 Dragoon、舞者 Dancer、赤魔法师 Red Mage、黑魔法师 Black Mage、绘灵法师 Pictomancer、召唤师 Summoner、机工士 Machinist、吟游诗人 Bard、忍者 Ninja，单 `Nero.dll` 十三职业合包。
-- 版本：1.0.8.10，适配 PromeRotation 1.5.11.1+（apiVersion 15）。
+- 版本：1.0.8.11，适配 PromeRotation 1.5.11.1+（apiVersion 15）。
+- 1.0.8.11 修复忍者结印期间重复提交上一枚印，导致错印变兔子、忍术无法完成的问题。
+- 停止输出旧 UI 诊断文本，并在模块加载后首次进入循环时清理 Logs 顶层的 `Nero诊断-*.log`；PRLog、PRError 和手动战斗录制保留。
+- 已通过双服编译和离线验证，修复后的 TC 游戏内完整循环仍待复测。
+
 - 1.0.8.10 蝰蛇新增「身位飞蛇」QT：下一刀身位不对且没有真北时，消耗一层飞蛇之魂填充。日随与高难默认关闭且隐藏，可在 QT 显隐页显示或由时间轴控制。遵守飞蛇之尾总开关、攒资源与时间轴资源保留，并保护即将到期的连击。
 - 1.0.8.9 新增忍者 NIN，支持日随、高难、倒计时起手、QT/热键、时间轴资源规划与战斗录制。长臂猿默认开启、扩程 3 米，可在战斗设置中调整。
 - 蝰蛇起手双牙增加动作确认与重试，减少动作锁导致的漏放。忍者开发版用户可切换至正式「Nero忍者」。
